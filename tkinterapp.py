@@ -325,7 +325,7 @@ def kies_kleur(kleur):
 
 # ==================== LOGIEK GRAFIEKEN (PAGINA 4) ====================
 def maak_kader_leeg():
-    """Verwijdert de oude grafiek/canvas uit het grafiekkader."""
+    """Verwijdert de oude grafiek uit het grafiekkader."""
     global huidige_canvas_widget
     if huidige_canvas_widget is not None:
         huidige_canvas_widget.destroy()
